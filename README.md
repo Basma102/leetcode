@@ -66,6 +66,7 @@
 | [0607-sales-person](https://github.com/Basma102/leetcode/tree/master/0607-sales-person) |
 | [0619-biggest-single-number](https://github.com/Basma102/leetcode/tree/master/0619-biggest-single-number) |
 | [1068-product-sales-analysis-i](https://github.com/Basma102/leetcode/tree/master/1068-product-sales-analysis-i) |
+| [1158-market-analysis-i](https://github.com/Basma102/leetcode/tree/master/1158-market-analysis-i) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Basma102/leetcode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Basma102/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
