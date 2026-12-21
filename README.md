@@ -65,6 +65,7 @@
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Basma102/leetcode/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [0607-sales-person](https://github.com/Basma102/leetcode/tree/master/0607-sales-person) |
 | [0619-biggest-single-number](https://github.com/Basma102/leetcode/tree/master/0619-biggest-single-number) |
+| [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Basma102/leetcode/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/Basma102/leetcode/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/Basma102/leetcode/tree/master/1075-project-employees-i) |
 | [1158-market-analysis-i](https://github.com/Basma102/leetcode/tree/master/1158-market-analysis-i) |
