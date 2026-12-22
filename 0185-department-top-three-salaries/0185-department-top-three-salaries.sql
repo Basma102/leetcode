@@ -1,22 +1,21 @@
-# Write your MySQL query statement below
-with jointure as (
-    select e.id,
-           e.name as Employee ,
-           e.salary as Salary ,
-           d.name as Department  
-    from Employee e
-    join Department d
-    on e.departmentId=d.id
-),
-ranked as (
-    select Department,
-           Employee,
-           Salary,
-           DENSE_RANK() over(partition by Department order by salary desc) as rnk
-    from jointure
+
+WITH RankedEmployees AS (
+    SELECT
+        d.name AS Department,
+        e.name AS Employee,
+        e.salary AS Salary,
+        DENSE_RANK() OVER (
+            PARTITION BY e.departmentId
+            ORDER BY e.salary DESC
+        ) AS salary_rank
+    FROM Employee e
+    JOIN Department d
+        ON e.departmentId = d.id
 )
-select Department,
-       Employee,
-       Salary
-from ranked
-where rnk<=3 
+
+SELECT
+    Department,
+    Employee,
+    Salary
+FROM RankedEmployees
+WHERE salary_rank <= 3;
