@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Basma102/leetcode/tree/master/0035-search-insert-position) |
 | [0217-contains-duplicate](https://github.com/Basma102/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Basma102/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/Basma102/leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -71,4 +72,8 @@
 | [1158-market-analysis-i](https://github.com/Basma102/leetcode/tree/master/1158-market-analysis-i) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Basma102/leetcode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Basma102/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/Basma102/leetcode/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
