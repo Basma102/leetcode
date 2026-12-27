@@ -71,6 +71,7 @@
 | [1075-project-employees-i](https://github.com/Basma102/leetcode/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/Basma102/leetcode/tree/master/1148-article-views-i) |
 | [1158-market-analysis-i](https://github.com/Basma102/leetcode/tree/master/1158-market-analysis-i) |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/Basma102/leetcode/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1661-average-time-of-process-per-machine](https://github.com/Basma102/leetcode/tree/master/1661-average-time-of-process-per-machine) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Basma102/leetcode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Basma102/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
